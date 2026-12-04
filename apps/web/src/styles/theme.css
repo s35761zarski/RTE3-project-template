@@ -2,15 +2,15 @@
 @theme {
   /* Dodawanie kolorów */
   /* --color-*: initial; wymusza tylko kolory zdefiniowane ręcznie, zalecane na późniejszych etapach implementacji */
-  --color-primary: #FF9E42;
+  --color-primary: #FF6063;
   --color-primary-hover: #1f40d1;
   --color-on-primary: #ffffff;
   --color-background: #f5f6fa;
   --color-surface: #ffffff;
-  --color-text: #85DDA3;
+  --color-text: #1b1d24;
   --color-text-muted: #6b7080;
-  --color-border: #d9dce5;
-  --color-danger: #FF383C;
+  --color-border: #FF6063;
+  --color-danger: #d93025;
 
   /* Dodawanie fontów */
   --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif; /* główny font */
