@@ -2,7 +2,7 @@
 @theme {
   /* Dodawanie kolorów */
   /* --color-*: initial; wymusza tylko kolory zdefiniowane ręcznie, zalecane na późniejszych etapach implementacji */
-  --color-primary: #2851f7;
+  --color-primary: #5CD285;
   --color-primary-hover: #1f40d1;
   --color-on-primary: #ffffff;
   --color-background: #f5f6fa;

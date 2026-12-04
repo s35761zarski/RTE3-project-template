@@ -17,13 +17,14 @@ function App() {
         className='rounded-lg bg-primary px-4 py-2 font-semibold text-white shadow hover:opacity-90 font-display'
         onClick={() => setCount((c) => c + 1)}
       >
-        Count is {count}
+        You pressed the button {count} times
       </button>
 
       <Button onClick={() => { console.log("testing") }} className='text-white'>Zapisz</Button>
       <Button variant='secondary'>Anuluj</Button>
       <Button variant='ghost' size='sm'>Więcej</Button>
       <Button variant='danger' disabled>Usuń</Button>
+      <Button variant='danger' enabled>Wydaj pieniądze</Button>
       <Button size='lg' className='w-full text-yellow-50'>Kup teraz</Button>
     </main>
   )
